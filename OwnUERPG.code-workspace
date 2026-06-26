@@ -1,0 +1,911 @@
+{
+	"folders": [
+		{
+			"name": "OwnUERPG",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+			"DOTNET_HOST_PATH": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "OwnUERPG Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"Linux",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Test",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPG LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPG LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPG",
+					"LinuxArm64",
+					"Shipping",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPGEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Debug",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPGEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"DebugGame",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"OwnUERPGEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"label": "OwnUERPGEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"OwnUERPGEditor",
+					"Linux",
+					"Development",
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch OwnUERPG (Debug)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "OwnUERPG Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPG (DebugGame)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "OwnUERPG Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPG (Development)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "OwnUERPG Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPG (Test)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "OwnUERPG Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPG (Shipping)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "OwnUERPG Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPGEditor (Debug)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "OwnUERPGEditor Linux Debug Build",
+				"args": [
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject"
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPGEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "OwnUERPGEditor Linux DebugGame Build",
+				"args": [
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject"
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Launch OwnUERPGEditor (Development)",
+				"request": "launch",
+				"program": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "OwnUERPGEditor Linux Development Build",
+				"args": [
+					"/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject"
+				],
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true,
+				"sourceFileMap": {
+					"/UEVFS/OwnUERPG": "/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG",
+					"/UEVFS/Root": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+				}
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/lquinones/Documents/LeoLab/UEProjects/ueultimate/OwnUERPG/OwnUERPG.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+					"DOTNET_HOST_PATH": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/lquinones/Documents/LeoLab/UE/UEEditor/Linux_Unreal_Engine_5.6.1"
+			}
+		]
+	}
+}
